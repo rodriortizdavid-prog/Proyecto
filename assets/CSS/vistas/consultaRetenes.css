@@ -1,0 +1,130 @@
+#tablaDisponibilidadesConsulta {
+    table-layout: fixed;
+    width: 100%; /* Asegúrate de que la tabla ocupe todo el ancho disponible */
+}
+
+#divTablaActuaciones{
+    overflow-y: auto !important;
+    height: 231px !important; /* Ajusta la altura según tus necesidades */
+}
+/* ANCHO DE COLUMNAS SI ES ADMIN */
+ /* RECURSO */
+ .adminTable th:nth-child(1) {
+    width: 170px;
+}
+/* EID */
+ .adminTable th:nth-child(2) {
+    width: 110px;
+}
+/* FECHA */
+.adminTable th:nth-child(3) {
+    width: 100px;
+}
+/* MODULO
+.adminTable th:nth-child(4) {
+} */
+/* DISPONIBILIDAD */
+.adminTable th:nth-child(5) {
+    width: 160px;
+}
+/* PUNTUAL */
+.adminTable th:nth-child(6) {
+    width: 120px;
+}
+
+/* PETICION
+.adminTable th:nth-child(7) {
+}
+TITULO
+.adminTable th:nth-child(8) {
+} */
+
+/* HORAS */
+.adminTable th:nth-child(9) {
+    width: 140px;
+}
+
+/* ANCHO DE COLUMNAS SI NO ES ADMIN */
+/* FECHA */
+.userTable th:nth-child(1) {
+    width: 60px;
+}
+/* MODULO */
+.userTable th:nth-child(2) {
+    width: 65px;
+}
+/* DISPONIBILIDAD */
+.userTable th:nth-child(3) {
+    width: 50px;
+}
+/* RETEN PUNTUAL */
+.userTable th:nth-child(4) {
+    width: 50px;
+}
+/* PETICION */
+.userTable th:nth-child(5) {
+    width: 160px;
+}
+/* TITULO */
+.userTable th:nth-child(6) {
+    width: 120px;
+}
+/* HORAS ACTUACIONES */
+.userTable th:nth-child(7) {
+    width: 60px;
+}
+
+
+
+
+#componenteConsultarRetenes {
+    margin: 5px 0 0 20px;
+}
+
+#tablaActuacionesConsulta {
+    table-layout: fixed; /* Mantiene el ancho definido en las columnas */
+    width: 100%; /* O el tamaño deseado */
+}
+
+#tablaActuacionesConsulta thead th:nth-child(1),
+#tablaActuacionesConsulta th:nth-child(1),
+#tablaActuacionesConsulta thead th:nth-child(2),
+#tablaActuacionesConsulta th:nth-child(2) {
+    width: 4% !important;
+}
+
+#tablaActuacionesConsulta thead th:nth-child(3),
+#tablaActuacionesConsulta th:nth-child(3),
+#tablaActuacionesConsulta thead th:nth-child(4),
+#tablaActuacionesConsulta th:nth-child(4) {
+    width: 23% !important;
+}
+
+#tablaActuacionesConsulta thead th:nth-child(5),
+#tablaActuacionesConsulta th:nth-child(5){
+    width: 3% !important;
+}
+
+/* CONSULTA RETENES */
+#containerConsultaFechas {
+    display: flex;
+    flex-direction: row;
+    margin-left: 0.5rem;
+}
+
+#containerConsultaFechas div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.fechasConsultas {
+    margin-left: 10px;
+    margin-right: 50px;
+}
+
+.form-switch {
+    padding-left: 60% !important;
+    padding-top: 5% !important;
+}
+

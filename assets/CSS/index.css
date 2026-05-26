@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* dvh descuenta la barra del navegador móvil; 100vh como fallback */
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+
+  background-color: #7000AA;
+  background-image: url('../IMG/loginWallpaper.svg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Tablet portrait: desplazar la ola para que la curva blanca sea visible */
+@media (max-width: 768px) and (orientation: portrait) {
+  body {
+    background-position: 20% center;
+  }
+}
+
+/* Móvil: la card ocupa toda la pantalla; permitir scroll si el teclado virtual sube */
+@media (max-width: 480px) {
+  body {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    align-items: flex-start;
+    overflow-y: auto;
+    background-position: 15% center;
+  }
+}
+
+/* Móvil landscape: volver a centrar la ola */
+@media (max-height: 480px) and (orientation: landscape) {
+  body {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    background-position: center center;
+  }
+}

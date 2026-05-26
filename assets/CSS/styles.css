@@ -1,0 +1,651 @@
+        /* ============================================
+                   RESET Y CONFIGURACIÓN BÁSICA
+                   ============================================ */
+
+        :not(:defined) {
+          display: none;
+        }
+
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          outline: none;
+
+        }
+
+        body {
+          margin: 0;
+          padding: 0;
+          overflow: hidden;
+        }
+
+        .bodyOverflowAllow {
+          overflow-y: auto;
+        }
+
+        html,
+        body {
+          display: flex;
+          flex-direction: column;
+          height: 100%;
+          width: 100%;
+          font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+          box-sizing: border-box;
+          background: #f8fafc;
+        }
+
+        /* ============================================
+                   LAYOUT PRINCIPAL (GRID)
+                   ============================================ */
+        .content {
+          display: grid;
+          grid-template-rows: 4.75rem 1fr;
+          /* Navbar fijo de 76px convertido a rem, resto para la tabla */
+          height: 100vh;
+          width: 100vw;
+        }
+
+        my-sidebar {
+          grid-row: 1;
+          /* Primera fila del grid (header) */
+          z-index: 1000;
+        }
+
+        /* EXCEL COMPONENT */
+        #Export2ExcelSlot {
+          background: transparent !important;
+        }
+
+        .table-component {
+          grid-row: 2;
+          /* Segunda fila del grid (contenido) */
+          overflow: hidden;
+          /* Sin scroll aquí */
+          background: #f8fafc;
+          display: flex;
+          flex-direction: column;
+        }
+
+        /* ============================================
+                   HEADER DE LA TABLA
+                   ============================================ */
+        .table-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0.75rem;
+          background: white;
+          border-bottom: 0.0625rem solid #e5e7eb;
+          flex-shrink: 0;
+          /* No permitir que se encoja */
+        }
+
+        /* Titulo tabla + componente */
+        .title-search-group {
+          display: flex;
+          align-items: center;
+          vertical-align: middle;
+          gap: 1rem;
+          /* Margen entre título y search filter */
+        }
+
+        .table-title {
+          margin: 0;
+          /* Quita cualquier margen por defecto del h3 */
+          white-space: nowrap;
+          /* Evita que el título se rompa en líneas */
+          color: rgb(206, 181, 221) !important
+            /* Color personalizado para el título */
+          ;
+        }
+
+        /* Nueva sección central para el periodo */
+        .center-section {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex: 1;
+          /* Ocupa todo el espacio disponible */
+        }
+
+        .center-section p {
+          margin: 0;
+          text-align: center;
+        }
+
+        /* Grupo de botones */
+        .button-group {
+          display: flex;
+          gap: 0.5rem;
+          align-items: center;
+        }
+
+        /* ============================================
+                   ESTILOS DE BOTONES
+                   ============================================ */
+        .btn-add {
+          background-color: rgb(222, 206, 232, 1) !important;
+          border-color: rgb(255, 255, 255) !important;
+          color: #000000 !important;
+          font-weight: bold !important;
+          border: none !important;
+          padding: 0.5rem 1rem !important;
+          border-radius: 0.375rem !important;
+          cursor: pointer !important;
+          font-size: 0.875rem !important;
+          transition: background-color 0.2s !important;
+        }
+
+        .btn-save {
+          background-color: rgb(166, 21, 227) !important;
+          border-color: rgb(255, 255, 255) !important;
+          color: #ffffff !important;
+          font-weight: bold !important;
+          border: none !important;
+          padding: 0.5rem 1rem !important;
+          border-radius: 0.375rem !important;
+          cursor: pointer !important;
+          font-size: 0.875rem !important;
+          transition: background-color 0.2s !important;
+        }
+
+        /* Estados hover de botones */
+        .btn-add:hover {
+          background-color: rgb(222, 206, 232, 1) !important;
+        }
+
+        .btn-save:hover {
+          background-color: rgb(166, 21, 227) !important;
+        }
+
+        /* Estados focus de botones */
+        .btn-add:focus {
+          outline: 0.125rem solid rgb(222, 206, 232, 1);
+          outline-offset: 0.125rem;
+        }
+
+        .btn-save:focus {
+          background-color: rgb(166, 21, 227) !important;
+          outline-offset: 0.125rem;
+        }
+
+        .btnActivo {
+          background-color: rgb(222, 206, 232) !important;
+          color: black !important;
+        }
+
+
+
+        /* ============================================
+                   CONTENEDOR Y TABLA
+                   ============================================ */
+        /* Contenedor con scroll */
+        .table-wrapper, .table-wrapperInf {
+          flex: 1 1 auto !important;
+          overflow: auto !important;
+          /* Scroll en el contenedor */
+          padding: 0 0.75rem 0.75rem !important;
+          position: relative !important;
+        }
+
+        .table-wrapper{
+          min-height: 36vh !important;
+        }
+
+        /* Configuración básica de la tabla */
+        table {
+          width: 100%;
+          border-collapse: collapse;
+          background: white;
+          table-layout: auto;
+          white-space: nowrap !important;
+        }
+
+        /* Header y body normales */
+        thead {
+          background-color: rgb(222, 206, 232) !important;
+        }
+
+        /* ============================================
+                   ESTILOS DE FILAS Y CELDAS
+                   ============================================ */
+        tr {
+          font-size: 0.6875rem !important;
+        }
+
+        /* Header de la tabla - sticky para múltiples filas */
+        thead {
+          position: sticky;
+          top: 0;
+          z-index: 10;
+          background-color: rgb(222, 206, 232) !important;
+        }
+
+        thead th {
+          color: rgb(0, 0, 0);
+          padding: 0.5rem;
+          text-align: left;
+          background-color: rgb(222, 206, 232) !important;
+          /* Asegurar fondo */
+        }
+
+        /* Fijar la primera fila del thead */
+        thead tr:first-child th {
+          position: sticky;
+          top: 0;
+          z-index: 12;
+        }
+
+        /* Fijar la segunda fila del thead */
+        thead tr:nth-child(2) th {
+          position: sticky;
+          top: 2.4rem;
+          /* Altura aproximada de la primera fila */
+          z-index: 11;
+        }
+
+        /* Bordes de celdas */
+        table th,
+        table td {
+          border-left: 0.05rem solid #dee2e6 !important;
+          border-right: 0.05rem solid #dee2e6 !important;
+        }
+
+        tbody tr {
+          height: 2.9875rem !important;
+
+        }
+
+        /* Celdas del cuerpo de la tabla */
+        tbody td {
+          padding: 0.5rem;
+          border-top: 0.0625rem solid #e5e7eb;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        /* Intercalado de filas (COLORES) */
+        tbody tr:nth-child(even) {
+          background: #efefef;
+        }
+
+        /* Intercalado de filas (COLORES) */
+        tbody tr:nth-child(odd) {
+          background: white;
+          border-bottom: 0.0625rem solid #e5e7eb; /* Borde solo para filas claras */
+        }
+
+        /* Fila Resaltada */
+        .filaResaltada {
+          color: black !important;
+          background-color: rgb(250, 234, 255) !important;
+        }
+
+        /* ============================================
+                   BOTONES ESPECIALES Y ELEMENTOS ADICIONALES
+                   ============================================ */
+        /* Estilo para botón eliminar */
+        .botonEspecial {
+          background-color: transparent !important;
+          border-color: rgb(188, 93, 247) !important;
+          padding-top: 0.2rem !important;
+          padding-bottom: 0.2rem !important;
+          padding-left: 0.4rem !important;
+          padding-right: 0.4rem !important;
+        }
+
+        /* Imagen reducida */
+        .imgReducida {
+          width: 0.9375rem !important;
+        }
+
+        .btnOrdenar1 {
+          margin-left: 0.5rem !important;
+          background-color: transparent;
+          border: 0;
+          outline: none;
+          transition: transform 0.3s ease-in-out;
+        }
+
+        .btnOrdenar1 img {
+          background-color: transparent !important;
+          position: relative;
+          width: 10px;
+          height: 10px;
+        }
+
+        .arrowUp {
+          content: url("../IMG/flechaOrdenacion.png");
+        }
+
+        .arrowRight {
+          content: url("../IMG/flechaOrdenacion.png");
+          transform: rotate(90deg);
+        }
+
+        .arrowDown {
+          content: url("../IMG/flechaOrdenacion.png");
+          transform: rotate(180deg);
+        }
+
+        /* CAMPOS SIN ESTILO */
+        /* Aplica estilos para que los selects y inputs parezcan texto */
+        .td-SinEstilo select,
+        .td-SinEstilo input:not([type="checkbox"]),
+        .td-SinEstilo date-picker {
+          border: none;
+          background: transparent !important;
+          appearance: none;
+          /* Oculta los estilos nativos del sistema */
+          pointer-events: none;
+          /* Desactiva la interacción */
+          width: 100vw;
+          font-size: inherit;
+        }
+
+        /* Asegurar que el botón de eliminación sigue visible */
+        .td-SinEstilo .btnBorrarCelula {
+          pointer-events: auto;
+        }
+
+        /* Tambien hay campos sin estilo con la clase InputForm */
+        .inputForm {
+          background-color: transparent;
+          border: 0;
+          margin: 0;
+          padding: 0;
+          padding-left: 10px;
+          margin-top: 17.5px;
+        }
+
+        /* ============================================
+               LAYOUT PARA PÁGINAS CON DOS TABLAS
+               ============================================ */
+
+        /* Contenedor principal para dos tablas */
+        .dual-table-layout {
+          display: grid;
+          grid-template-rows: 4.75rem 1fr;
+          /* Navbar fijo de 76px convertido a rem, resto para las tablas */
+          height: 100vh;
+          width: 100vw;
+        }
+
+        /* Área de contenido con dos tablas */
+        .dual-table-content {
+          grid-row: 2;
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          background: #f8fafc;
+          gap: 1rem;
+        }
+
+        /* Cada sección de tabla ocupa el 50% */
+        .table-section {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          background: white;
+          overflow: hidden;
+        }
+
+        /* Header específico para cada tabla en layout dual */
+        .dual-table-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0.75rem;
+          background: white;
+          flex-shrink: 0;
+        }
+
+        /* Wrapper específico para tablas en layout dual */
+        .dual-table-wrapper {
+            min-height: 36vh !important;
+          flex: 1;
+          overflow: auto;
+          padding: 0 0.75rem 0.75rem;
+          position: relative;
+        }
+
+        /* Ajustes específicos para títulos en layout dual */
+        .dual-table-title {
+          margin: 0;
+          color: rgb(206, 181, 221) !important;
+          font-size: 1.25rem;
+          white-space: nowrap;
+        }
+
+        /* ============================================
+            PROPORCIONES PERSONALIZADAS PARA TABLAS DUALES
+            ============================================ */
+
+        /* Proporciones 80% */
+        .table-section.height-80 {
+          flex: 4;
+          /* 80% aproximadamente */
+        }
+
+        /* Proporciones 70% */
+        .table-section.height-70 {
+          flex: 2.33;
+          /* 70% aproximadamente */
+        }
+
+        /* Proporciones 60% */
+        .table-section.height-60 {
+          flex: 1.5;
+          /* 60% aproximadamente */
+        }
+
+        /* Proporciones 50% */
+        .table-section.height-50 {
+          flex: 1;
+          min-height: 360px;
+          /* 50% cada una */
+        }
+
+        /* Proporciones 40% */
+        .table-section.height-40 {
+          flex: 0.67;
+          /* 40% aproximadamente */
+        }
+
+        /* Proporciones 30% */
+        .table-section.height-30 {
+          flex: 0.43;
+          /* 30% aproximadamente */
+        }
+
+        /* Proporciones 20% */
+        .table-section.height-20 {
+          flex: 0.25;
+          /* 20% aproximadamente */
+        }
+
+
+        /* ============================================
+           LAYOUT PARA PÁGINAS CON TRES TABLAS
+           ============================================ */
+
+        /* Contenedor principal — mismo grid que dual */
+        .triple-table-layout {
+          display: grid;
+          grid-template-rows: 4.75rem 1fr;
+          height: 100vh;
+          width: 100vw;
+        }
+
+        /* Área de contenido con tres tablas */
+        .triple-table-content {
+          grid-row: 2;
+          display: flex;
+          flex-direction: column;
+          overflow-y: auto;
+          background: #f8fafc;
+          gap: 0.75rem;
+        }
+
+        /* Header de cada tabla */
+        .triple-table-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0.75rem;
+          background: white;
+          flex-shrink: 0;
+        }
+
+        /* Wrapper de la tabla, crece dentro de la sección */
+        .triple-table-wrapper {
+          min-height: 0;
+          flex: 1;
+          overflow: auto;
+          padding: 0 0.75rem 0.75rem;
+          position: relative;
+        }
+
+        /* Título de cada tabla */
+        .triple-table-title {
+          margin: 0;
+          color: rgb(206, 181, 221) !important;
+          font-size: 1.25rem;
+          white-space: nowrap;
+        }
+
+        /* ============================================
+           PROPORCIONES PARA TRES TABLAS
+           ============================================ */
+
+        /* Un tercio (33%) — crece para llenar espacio */
+        .table-section.height-33 {
+          flex: 1;
+          min-height: 0;
+        }
+
+        /* La mitad (50%) — tabla principal en layout 50 / 25 / 25 */
+        .table-section.height-50 {
+          flex: 2;
+          min-height: 0;
+        }
+
+        /* Un cuarto (25%) — combinar con height-50 para layout 50 / 25 / 25 */
+        .table-section.height-25 {
+          flex: 0.5;
+          min-height: 0;
+        }
+
+
+        /* ============================================
+           ESTILOS VARIOS
+           ============================================ */
+        #periodo{
+          font-weight: bold !important;
+        }
+
+
+        /* ============================================
+           ESTILOS PARA TOOLTIP PERSONALIZADOS
+           ============================================ */
+
+
+        /* TOOLTIPS RESPONSIVE */
+        body .tooltip .tooltip-inner {
+          max-width: clamp(200px, 80vw, 800px) !important;
+          word-wrap: break-word;
+          word-break: break-word;
+          line-height: 1.4;
+          padding: 0.5rem;
+          font-size: clamp(0.75rem, 2vw, 0.875rem);
+        }
+
+        body .tooltip .tooltip-arrow::before {
+          max-width: clamp(200px, 80vw, 800px) !important;
+        }
+
+        /* Ajustes específicos por tamaño de pantalla */
+        @media (max-width: 768px) {
+          body .tooltip .tooltip-inner {
+            max-width: 85vw !important;
+            padding: 0.4rem;
+            font-size: 0.8rem;
+          }
+
+          body .tooltip .tooltip-arrow::before {
+            max-width: 85vw !important;
+          }
+        }
+
+        @media (max-width: 480px) {
+          body .tooltip .tooltip-inner {
+            max-width: 95vw !important;
+            padding: 0.3rem;
+            font-size: 0.75rem;
+          }
+
+          body .tooltip .tooltip-arrow::before {
+            max-width: 95vw !important;
+          }
+        }
+
+        @media (max-width: 320px) {
+          body .tooltip .tooltip-inner {
+            max-width: 98vw !important;
+            padding: 0.25rem;
+            font-size: 0.7rem;
+          }
+
+          body .tooltip .tooltip-arrow::before {
+            max-width: 98vw !important;
+          }
+        }
+
+        /* MENSAJES TOOLTIP */
+        .tippy-box[data-theme="custom-tooltip"] {
+          border: 3px solid rgb(166, 21, 227);
+          background-color: white !important;
+          color: black !important;
+          border-radius: 8px !important;
+          outline: none !important;
+          padding: 0.5rem;
+          max-width: 90vw;
+          /* Limita el ancho en pantallas pequeñas */
+          word-wrap: break-word;
+          word-break: break-word;
+          font-size: clamp(0.75rem, 2vw, 0.875rem);
+          /* Texto responsive */
+          line-height: 1.4;
+        }
+
+        /* Ajustes para tablets */
+        @media (max-width: 768px) {
+          .tippy-box[data-theme="custom-tooltip"] {
+            max-width: 85vw;
+            padding: 0.4rem;
+            border-width: 2px;
+            font-size: 0.8rem;
+          }
+        }
+
+        /* Ajustes para móviles */
+        @media (max-width: 480px) {
+          .tippy-box[data-theme="custom-tooltip"] {
+            max-width: 95vw;
+            padding: 0.3rem;
+            border-width: 2px;
+            font-size: 0.75rem;
+            border-radius: 6px !important;
+          }
+        }
+
+        /* Ajustes para pantallas muy pequeñas */
+        @media (max-width: 320px) {
+          .tippy-box[data-theme="custom-tooltip"] {
+            max-width: 98vw;
+            padding: 0.25rem;
+            font-size: 0.7rem;
+          }
+        }

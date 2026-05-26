@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+
+    <!-- Fondo morado: gradiente radial centrado a la derecha -->
+    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="1100" cy="340" r="820">
+      <stop offset="0"   stop-color="#B020F0"/>
+      <stop offset="0.5" stop-color="#9000CC"/>
+      <stop offset="1"   stop-color="#5C0088"/>
+    </radialGradient>
+
+    <!-- Zona blanca: brillo radial desde el centro-izquierda, se disuelve en rosa-lila -->
+    <radialGradient id="wg" gradientUnits="userSpaceOnUse" cx="160" cy="330" r="580">
+      <stop offset="0"    stop-color="white"/>
+      <stop offset="0.62" stop-color="white"/>
+      <stop offset="0.84" stop-color="#EEB0FF"/>
+      <stop offset="1"    stop-color="#CC55FF" stop-opacity="0"/>
+    </radialGradient>
+
+  </defs>
+
+  <!-- Fondo morado -->
+  <rect width="1440" height="900" fill="url(#bg)"/>
+
+  <!-- Región blanca con curva en S -->
+  <path d="M0 0 L520 0
+           C850 0 750 280 580 460
+           C410 640 320 860 300 900
+           L0 900 Z"
+        fill="url(#wg)"/>
+
+  <!-- Líneas onduladas en S sobre la zona morada (decreciendo en opacidad) -->
+  <g fill="none" stroke-width="1.25">
+    <path d="M560 0 C890 0 790 280 620 460 C450 640 360 860 340 900" stroke="rgba(255,215,255,0.30)"/>
+    <path d="M600 0 C930 0 830 280 660 460 C490 640 400 860 380 900" stroke="rgba(255,215,255,0.27)"/>
+    <path d="M640 0 C970 0 870 280 700 460 C530 640 440 860 420 900" stroke="rgba(255,215,255,0.25)"/>
+    <path d="M680 0 C1010 0 910 280 740 460 C570 640 480 860 460 900" stroke="rgba(255,215,255,0.22)"/>
+    <path d="M720 0 C1050 0 950 280 780 460 C610 640 520 860 500 900" stroke="rgba(255,215,255,0.20)"/>
+    <path d="M760 0 C1090 0 990 280 820 460 C650 640 560 860 540 900" stroke="rgba(255,215,255,0.18)"/>
+    <path d="M800 0 C1130 0 1030 280 860 460 C690 640 600 860 580 900" stroke="rgba(255,215,255,0.16)"/>
+    <path d="M840 0 C1170 0 1070 280 900 460 C730 640 640 860 620 900" stroke="rgba(255,215,255,0.14)"/>
+    <path d="M880 0 C1210 0 1110 280 940 460 C770 640 680 860 660 900" stroke="rgba(255,215,255,0.13)"/>
+    <path d="M920 0 C1250 0 1150 280 980 460 C810 640 720 860 700 900" stroke="rgba(255,215,255,0.12)"/>
+    <path d="M960 0 C1290 0 1190 280 1020 460 C850 640 760 860 740 900" stroke="rgba(255,215,255,0.10)"/>
+    <path d="M1000 0 C1330 0 1230 280 1060 460 C890 640 800 860 780 900" stroke="rgba(255,215,255,0.09)"/>
+    <path d="M1040 0 C1370 0 1270 280 1100 460 C930 640 840 860 820 900" stroke="rgba(255,215,255,0.08)"/>
+    <path d="M1080 0 C1410 0 1310 280 1140 460 C970 640 880 860 860 900" stroke="rgba(255,215,255,0.07)"/>
+    <path d="M1120 0 C1440 0 1350 280 1180 460 C1010 640 920 860 900 900" stroke="rgba(255,215,255,0.06)"/>
+  </g>
+
+</svg>

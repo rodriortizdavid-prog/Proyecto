@@ -1,0 +1,482 @@
+/* REGISTRO RETENES */
+#tablaDisponibilidades {
+    table-layout: fixed;
+    width: 100%;
+}
+
+#tablaDisponibilidades tbody td,
+#tablaDisponibilidades tbody td input,
+#tablaDisponibilidades tbody td select,
+#tablaActuacionesRetenes tbody td,
+#tablaActuacionesRetenes tbody td input,
+#tablaActuacionesRetenes tbody td select {
+    font-size: 0.75rem !important;
+}
+
+#tablaDisponibilidades th,
+#tablaDisponibilidades td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* FECHA */
+#tablaDisponibilidades thead th:nth-child(1),
+#tablaDisponibilidades th:nth-child(1) {
+    width: 2.6% !important;
+}
+
+/* MODULO */
+#tablaDisponibilidades thead th:nth-child(2),
+#tablaDisponibilidades th:nth-child(2) {
+    width: 5.5% !important;
+}
+
+/* TIPO */
+#tablaDisponibilidades thead th:nth-child(3),
+#tablaDisponibilidades th:nth-child(3) {
+    width: 3% !important;
+}
+
+/* RETEN PUNTUAL */
+#tablaDisponibilidades thead th:nth-child(4),
+#tablaDisponibilidades th:nth-child(4) {
+    width: 2.5% !important;
+}
+
+/* PETIICION */
+#tablaDisponibilidades thead th:nth-child(5),
+#tablaDisponibilidades th:nth-child(5) {
+    width: 6% !important;
+}
+
+/* TITULO */
+#tablaDisponibilidades thead th:nth-child(6),
+#tablaDisponibilidades th:nth-child(6) {
+    width: 7.5% !important;
+}
+
+/* HORAS */
+#tablaDisponibilidades thead th:nth-child(7),
+#tablaDisponibilidades th:nth-child(7) {
+    width: 2.8% !important;
+}
+
+/* ACCIONES */
+#tablaDisponibilidades thead th:nth-child(8),
+#tablaDisponibilidades th:nth-child(8) {
+    width: 2% !important;
+}
+
+#divTablaActuaciones {
+    height: 16rem !important;
+}
+
+#tablaActuacionesRetenes {
+    table-layout: fixed;
+    width: 100%;
+}
+
+#tablaActuacionesRetenes thead th:nth-child(1),
+#tablaActuacionesRetenes th:nth-child(1),
+#tablaActuacionesRetenes thead th:nth-child(2),
+#tablaActuacionesRetenes th:nth-child(2) {
+    width: 4% !important;
+}
+
+#tablaActuacionesRetenes thead th:nth-child(3),
+#tablaActuacionesRetenes th:nth-child(3),
+#tablaActuacionesRetenes thead th:nth-child(4),
+#tablaActuacionesRetenes th:nth-child(4) {
+    width: 23% !important;
+}
+
+#tablaActuacionesRetenes thead th:nth-child(5),
+#tablaActuacionesRetenes th:nth-child(5),
+#tablaActuacionesRetenes thead th:nth-child(6),
+#tablaActuacionesRetenes th:nth-child(6) {
+    width: 3% !important;
+}
+
+
+#crearActuacion {
+    height: 42px !important;
+    margin-right: 0.7% !important;
+}
+
+#crearRegistro {
+    height: 42px !important;
+    margin-right: 0.7% !important;
+}
+
+#thTitulo {
+    max-width: 50px !important;
+}
+
+.titulo{
+    margin-left: 0.8% !important;
+}
+
+.selectModulo {
+    width: 100% !important;
+}
+
+.selectDisponibilidad {
+    width: 100% !important;
+}
+
+.selectCodigoDisponibilidad {
+    width: 100% !important;
+}
+
+input[name="TituloReten"] {
+    width: 100% !important;
+}
+
+.horasReten {
+    width: 140px !important;
+}
+
+.tituloReten,
+.descripcion,
+.actividad {
+    text-overflow: ellipsis;
+}
+
+.btnEliminarActuacionExistente {
+    margin-top: 5.5px;
+    margin-left: 15px !important;
+}
+
+.btnEliminarActuacion {
+    margin-left: 15px !important;
+}
+
+.form-switch {
+    padding-left: 60% !important;
+    padding-top: 5% !important;
+}
+
+.tdRetenPuntual,
+.tdBotonesAcciones {
+    padding: 1% !important;
+}
+
+.titulosPaginasBotones {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center; /* Asegura que todo esté alineado verticalmente */
+    flex-wrap: wrap; /* Permite que los elementos se acomoden si no caben */
+}
+
+.buttonsActionsArticle {
+    width: 27% !important;
+    display: flex;
+    justify-content: flex-end; /* Asegura que los botones se peguen a la derecha */
+    gap: 10px; /* Espacio entre botones */
+    min-width: 250px; /* Evita que se colapsen demasiado en pantallas pequeñas */
+    margin-right: 0.6% !important;
+}
+
+@media screen and (max-width: 1424px) {
+
+    #periodo{
+        margin-left: 16% !important;
+    }
+
+    .buttonsActionsArticle {
+        width: 38% !important;}
+    
+
+}
+
+#tablaActuaciones tbody tr td input {
+    margin-bottom: 10px;
+}
+
+.td-SinEstilo select,
+.td-SinEstilo input:not([type="checkbox"]),
+.td-SinEstilo date-picker,
+.camposSinEstilo {
+    border: none !important;
+    background: transparent !important;
+    appearance: none !important;
+    /* Oculta los estilos nativos del sistema */
+    pointer-events: none !important;
+    /* Desactiva la interacción */
+    width: 100% !important;
+    font-size: .875rem !important;
+}
+
+/* PARA ESTAR ALINEADO CON LOS DEMAS CAMPOS */
+.inputForm {
+    margin-top: 6% !important;
+}
+
+/* SIN ACCION CHECKBOX */
+/* Estilo de un form-switch deshabilitado (sin marcar) */
+.form-switch .CheckBoxSinAccion:disabled {
+    background-color: #e9ecef;
+    /* Fondo gris claro */
+    border-color: #ccc;
+    /* Borde gris claro */
+    cursor: not-allowed;
+    /* Cursor bloqueado */
+}
+
+/* Estilo de un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxSinAccion:checked {
+    background-color: #b6b8ba;
+    /* Fondo más oscuro al estar marcado */
+    border-color: #bbb;
+    /* Borde más oscuro */
+}
+
+/* Color de la bola en un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxSinAccion:disabled:checked::before {
+    background-color: #888;
+    /* Bola más oscura */
+}
+
+/* CON ACCION CHECKBOX */
+.form-switch .CheckBoxConAccion {
+    border-color: #d900ff !important;
+    /* Fondo gris claro */
+    border-width: 2px !important;
+    /* Tamaño del borde aumentado */
+    background-color: #ffffff !important;
+    /* Borde gris claro */
+}
+
+/* Estilo de un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxConAccion:checked {
+    background-color: #d900ff !important;
+    /* Fondo más oscuro al estar marcado */
+    border-color: #bbb !important;
+    /* Borde más oscuro */
+}
+
+#periodo{
+    margin-left: 7.5%;
+}
+
+.btnOculto{
+    visibility: hidden !important;
+}
+
+.btnAñadirRetenes {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+.btnAñadirRetenes:hover {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+.btnAñadirRetenes:active {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+#botonRegistrarRetenes {
+    background-color: rgb(166, 21, 227) !important;
+    color: white !important;
+    font-weight: bold !important;
+    border-color: rgb(255, 255, 255) !important;
+
+}
+
+#botonRegistrarRetenes:hover {
+    background-color: rgb(166, 21, 227) !important;
+
+}
+
+#botonRegistrarRetenes:active {
+    background-color: rgb(166, 21, 227) !important;
+}
+
+#articuloFormReten {
+    margin-top: 2% !important;
+}
+
+/* MARGENES TABLA DISPONIBILIDADES */
+#tablaDisponibilidades select,
+#tablaDisponibilidades input,
+#tablaActuacionesRetenes input {
+    margin: 0% !important;
+    padding: 0% !important;
+    padding-top: .25rem !important;
+    padding-bottom: .25rem !important;
+    padding-left: .5rem !important;
+    font-size: .875rem !important;
+}
+
+.form-switch {
+    padding-left: 2.5em !important;
+}
+
+#tablaDisponibilidades tbody td,
+#tablaActuacionesRetenes tbody td {
+    vertical-align: middle;
+}
+
+/* Aumenta la especificidad para asegurarte de que esta regla se aplique */
+body #divtablaDisponibilidades {
+    max-height: 300px !important;
+}
+
+body .btnSinAccion {
+    border: none !important;
+}
+
+
+
+body .btnSinAccion #crearActuacion {
+    background-color: rgb(186, 186, 186) !important;
+    color: white !important;
+}
+
+#namePageNav {
+    margin-left: 1% !important;
+    margin-right: 1% !important;
+}
+
+/* PARA ESTAR ALINEADO CON LOS DEMAS CAMPOS */
+.inputForm {
+    margin-top: 6% !important;
+}
+
+/* SIN ACCION CHECKBOX */
+/* Estilo de un form-switch deshabilitado (sin marcar) */
+.form-switch .CheckBoxSinAccion:disabled {
+    background-color: #e9ecef;
+    /* Fondo gris claro */
+    border-color: #ccc;
+    /* Borde gris claro */
+    cursor: not-allowed;
+    /* Cursor bloqueado */
+}
+
+/* Estilo de un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxSinAccion:checked {
+    background-color: #b6b8ba;
+    /* Fondo más oscuro al estar marcado */
+    border-color: #bbb;
+    /* Borde más oscuro */
+}
+
+/* Color de la bola en un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxSinAccion:disabled:checked::before {
+    background-color: #888;
+    /* Bola más oscura */
+}
+
+/* CON ACCION CHECKBOX */
+.form-switch .CheckBoxConAccion {
+    border-color: #d900ff !important;
+    /* Fondo gris claro */
+    border-width: 2px !important;
+    /* Tamaño del borde aumentado */
+    background-color: #ffffff !important;
+    /* Borde gris claro */
+}
+
+/* Estilo de un form-switch deshabilitado (marcado) */
+.form-switch .CheckBoxConAccion:checked {
+    background-color: #d900ff !important;
+    /* Fondo más oscuro al estar marcado */
+    border-color: #bbb !important;
+    /* Borde más oscuro */
+}
+
+#periodo{
+    margin-left: 7.5%;
+}
+
+.btnOculto{
+    visibility: hidden !important;
+}
+
+.btnAñadirRetenes {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+.btnAñadirRetenes:hover {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+.btnAñadirRetenes:active {
+    background-color: rgb(222, 206, 232, 1) !important;
+    color: #000000 !important;
+}
+
+#botonRegistrarRetenes {
+    background-color: rgb(166, 21, 227) !important;
+    color: white !important;
+    font-weight: bold !important;
+    border-color: rgb(255, 255, 255) !important;
+
+}
+
+#botonRegistrarRetenes:hover {
+    background-color: rgb(166, 21, 227) !important;
+
+}
+
+#botonRegistrarRetenes:active {
+    background-color: rgb(166, 21, 227) !important;
+}
+
+#articuloFormReten {
+    margin-top: 2% !important;
+}
+
+/* MARGENES TABLA DISPONIBILIDADES */
+#tablaDisponibilidades select,
+#tablaDisponibilidades input,
+#tablaActuacionesRetenes input {
+    margin: 0% !important;
+    padding: 0% !important;
+    padding-top: .25rem !important;
+    padding-bottom: .25rem !important;
+    padding-left: .5rem !important;
+    font-size: .875rem !important;
+}
+
+.form-switch {
+    padding-left: 2.5em !important;
+}
+
+#tablaDisponibilidades tbody td,
+#tablaActuacionesRetenes tbody td {
+    vertical-align: middle;
+}
+
+/* Aumenta la especificidad para asegurarte de que esta regla se aplique */
+body #divtablaDisponibilidades {
+    max-height: 300px !important;
+}
+
+body .btnSinAccion {
+    border: none !important;
+}
+
+
+
+body .btnSinAccion #crearActuacion {
+    background-color: rgb(186, 186, 186) !important;
+    color: white !important;
+}
+
+#namePageNav {
+    margin-left: 1% !important;
+    margin-right: 1% !important;
+}
+
+html body .divContenedorTablasMedias {
+    height: calc(40vh - 15px) !important;
+}

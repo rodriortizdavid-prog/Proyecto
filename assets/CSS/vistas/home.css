@@ -1,0 +1,284 @@
+/* ============================================
+   INTEGRACIÓN DEL CALENDARIO CON ESTILOS DE TABLA
+   ============================================ */
+
+/* Contenedor específico del calendario */
+.calendar-container {
+    background: white;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+/* Hacer que el calendario ocupe todo el espacio disponible */
+#calendar {
+    min-height: 600px;
+    height: 100%;
+    width: 100%;
+    border-radius: 0.375rem;
+    overflow: hidden;
+}
+
+/* OCULTAR COMPLETAMENTE el header del calendario de FullCalendar */
+.fc-header-toolbar {
+    display: none !important;
+}
+
+/* ESTILOS PARA LOS BOTONES DE NAVEGACIÓN PERSONALIZADOS */
+.calendar-navigation {
+    display: flex !important;
+    gap: 0.5rem !important;
+    align-items: center !important;
+    margin-right: 1rem !important;
+}
+
+.calendar-navigation .btn {
+    background-color: rgb(222, 206, 232) !important;
+    border-color: rgb(222, 206, 232) !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    padding: 0.375rem 0.75rem !important;
+    border-radius: 0.375rem !important;
+    font-size: 0.875rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.calendar-navigation .btn:hover {
+    background-color: rgb(206, 181, 221) !important;
+    border-color: rgb(206, 181, 221) !important;
+    color: #000 !important;
+    transform: translateY(-1px) !important;
+}
+
+.calendar-navigation .btn:focus {
+    box-shadow: 0 0 0 0.2rem rgba(222, 206, 232, 0.25) !important;
+}
+
+.calendar-navigation .btn i {
+    font-size: 0.75rem !important;
+}
+
+/* Ajustar el button-group para que los botones se vean */
+.button-group {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    flex-wrap: wrap !important;
+}
+
+/* Estilos para los headers de los días de la semana */
+.fc-col-header-cell {
+    background-color: rgb(222, 206, 232) !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    padding: 0.75rem 0.5rem !important;
+    border: 1px solid #dee2e6 !important;
+    text-align: center !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 10 !important;
+}
+
+.fc-col-header-cell-cushion {
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    font-size: 0.875rem !important;
+    font-weight: bold !important;
+}
+
+/* Celdas de los días siguiendo el patrón de las tablas */
+.fc-daygrid-day {
+    border: 1px solid #e5e7eb !important;
+    min-height: 120px !important;
+    background: white !important;
+}
+
+/* Intercalado de filas como en las tablas */
+.fc-daygrid-week:nth-child(even) .fc-daygrid-day {
+    background: #efefef !important;
+}
+
+.fc-daygrid-week:nth-child(odd) .fc-daygrid-day {
+    background: white !important;
+}
+
+/* Números de los días */
+.fc-daygrid-day-number {
+    color: #374151 !important;
+    font-weight: 500 !important;
+    padding: 0.5rem !important;
+}
+
+/* Días de otros meses (más tenues) */
+.fc-day-other .fc-daygrid-day-number {
+    color: #9ca3af !important;
+}
+
+/* Día actual resaltado */
+.fc-day-today {
+    background-color: rgb(250, 234, 255) !important;
+    border-color: rgb(166, 21, 227) !important;
+}
+
+.fc-day-today .fc-daygrid-day-number {
+    background-color: rgb(166, 21, 227) !important;
+    color: white !important;
+    border-radius: 50% !important;
+    width: 2rem !important;
+    height: 2rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0.25rem !important;
+}
+
+/* Eventos en el calendario */
+.fc-event {
+    border-radius: 0.25rem !important;
+    padding: 0.125rem 0.5rem !important;
+    margin: 0.125rem 0.25rem !important;
+    font-size: 0.75rem !important;
+    cursor: pointer !important;
+    border: none !important;
+    font-weight: 500 !important;
+}
+
+.fc-event-title {
+    font-weight: 500 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+/* Hover en eventos */
+.fc-event:hover {
+    opacity: 0.8 !important;
+    transform: translateY(-1px) !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Contenedor de eventos del día */
+.fc-daygrid-event-harness {
+    margin: 0.125rem !important;
+}
+
+/* Popover personalizado */
+.fc-popover {
+    background: white !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 0.375rem !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+    z-index: 9999 !important;
+    max-width: 300px !important;
+}
+
+.fc-popover-header {
+    background-color: rgb(222, 206, 232) !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    padding: 0.75rem !important;
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+.fc-popover-body {
+    padding: 0.75rem !important;
+}
+
+/* Enlace "más eventos" */
+.fc-daygrid-more-link {
+    color: rgb(166, 21, 227) !important;
+    font-weight: 500 !important;
+    font-size: 0.75rem !important;
+    padding: 0.125rem 0.25rem !important;
+    margin: 0.125rem 0.25rem !important;
+    border-radius: 0.25rem !important;
+    background-color: rgba(166, 21, 227, 0.1) !important;
+}
+
+.fc-daygrid-more-link:hover {
+    background-color: rgba(166, 21, 227, 0.2) !important;
+    text-decoration: none !important;
+}
+
+/* Botón "Añadir Evento" */
+.table-header .btn-add {
+    background-color: rgb(222, 206, 232) !important;
+    border-color: rgb(222, 206, 232) !important;
+    color: #000 !important;
+    font-weight: bold !important;
+}
+
+.table-header .btn-add:hover {
+    background-color: rgb(206, 181, 221) !important;
+    border-color: rgb(206, 181, 221) !important;
+}
+
+/* Información del período en el centro */
+#calendar-period-info {
+    font-size: 1.75rem !important;
+    font-weight: bold !important;
+    margin: 0 !important;
+}
+
+/* Mantener estilos existentes del modal */
+.obligatorio, .spanEdit {
+    color: red !important;
+}
+
+.no-resize {
+    resize: none;
+}
+
+#eventoApariencia {
+    width: 30% !important;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .table-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .title-search-group,
+    .center-section,
+    .button-group {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .calendar-navigation {
+        justify-content: center !important;
+        margin-right: 0 !important;
+        margin-bottom: 0.5rem !important;
+    }
+    
+    .calendar-navigation .btn {
+        font-size: 0.75rem !important;
+        padding: 0.25rem 0.5rem !important;
+    }
+    
+    #calendar {
+        min-height: 400px;
+    }
+    
+    .fc-daygrid-day {
+        min-height: 80px !important;
+    }
+    
+    .fc-event {
+        font-size: 0.625rem !important;
+        padding: 0.0625rem 0.25rem !important;
+    }
+}
+
+/* Bordes del calendario para que coincida con las tablas */
+.fc-scrollgrid {
+    border: 1px solid #e5e7eb !important;
+    border-radius: 0.375rem !important;
+}
+
+.fc-scrollgrid-section > * {
+    border-color: #e5e7eb !important;
+}

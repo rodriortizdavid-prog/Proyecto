@@ -1,0 +1,70 @@
+#tablaGestionVisibilidadPeticiones {
+    table-layout: fixed;
+    width: 100%;
+}
+
+/* REGISTRO PETICIONES */
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(1),
+#tablaGestionVisibilidadPeticiones th:nth-child(1){
+    width: 10% !important;
+}
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(2),
+#tablaGestionVisibilidadPeticiones th:nth-child(2){
+    width: 6.5% !important;
+}
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(3),
+#tablaGestionVisibilidadPeticiones th:nth-child(3){
+    width: 5.5% !important;
+}
+
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(4),
+#tablaGestionVisibilidadPeticiones th:nth-child(4){
+    width: 9% !important;
+}
+
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(5),
+#tablaGestionVisibilidadPeticiones th:nth-child(5){
+    width: 10% !important;
+}
+
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(6),
+#tablaGestionVisibilidadPeticiones th:nth-child(6){
+    width: 3.5% !important;
+}
+
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(7),
+#tablaGestionVisibilidadPeticiones th:nth-child(7){
+    width: 3% !important;
+}
+
+
+#tablaGestionVisibilidadPeticiones thead th:nth-child(8),
+#tablaGestionVisibilidadPeticiones th:nth-child(8){
+    width: 3% !important;
+}
+
+/* DISEÑO */
+
+.selectModulo {
+    width: 100% !important;
+}
+
+.selectDisponibilidad {
+    width: 100% !important;
+}
+
+.codigoPeticion {
+    width: 100% !important;
+}
+
+
+.estado{
+    margin-top: 5px !important;
+}

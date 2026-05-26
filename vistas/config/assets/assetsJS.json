@@ -1,0 +1,170 @@
+{
+  "shared": {
+    "tableManager": "/assets/JS/components/TableManager.js",
+    "searchFilter": "/assets/JS/components/SearchFilter/SearchFilter.js",
+    "datePicker": "/assets/JS/components/DatePicker/DatePicker.js",
+    "datePickerMultiple": "/assets/JS/components/DatePickerMultiple/DatePickerMultiple.js",
+    "select": "/assets/JS/components/Select/Select.js",
+    "textArea": "/assets/JS/components/TextArea/TextArea.js",
+    "validacionRetenes": "/assets/JS/components/ValidacionRetenes/ValidacionRetenes.js",
+    "incumplimientos": "/assets/JS/components/Incumplimientos/Incumplimientos.js"
+  },
+  "pages": {
+    "home": {
+      "components": ["datePickerMultiple", "datePicker"],
+      "scripts": ["/assets/JS/components/Home/home.js"]
+    },
+    "informacionGeneral": {
+      "components": ["select", "datePickerMultiple", "textArea"],
+      "scripts": ["/assets/JS/components/InformacionGeneral/informacionGeneral.js"]
+    },
+    "gestionCelula": {
+      "components": ["datePickerMultiple", "datePicker", "searchFilter", "tableManager"],
+      "scripts": ["/assets/JS/components/GestionAsignaciones/gestionAsignaciones.js"]
+    },
+
+    "gestionEquipo": {
+      "components": ["datePickerMultiple", "datePicker", "searchFilter", "tableManager"],
+      "scripts": ["/assets/JS/components/GestionEquipos/gestionEquipos.js"]
+    },
+
+    "registroRetenes": {
+      "components": ["tableManager"],
+      "scripts": ["/assets/JS/components/RegistroRetenes/RegistroRetenes.js"]
+    },
+
+    "consultaRetenes": {
+      "components": [ "select", "datePickerMultiple" ,"datePicker", "validacionRetenes", "textArea"]
+    },
+ 
+    "validacionRetenes": {
+      "components": [ "select", "datePickerMultiple" ,"datePicker", "validacionRetenes", "textArea"]
+    },
+ 
+    "revisionRetenes": {
+      "components": ["tableManager"],
+      "scripts": ["/assets/JS/components/RevisionRetenes/revisionRetenes.js"]
+    },
+
+    "registroAlegaciones": {
+      "components": ["tableManager", "incumplimientos"]
+    },
+
+    "consultaAlegaciones": {
+      "components": ["tableManager", "incumplimientos", "datePicker"]
+    },
+
+    "consultaResultados": {
+      "components": ["tableManager", "incumplimientos", "datePicker"]
+    },
+
+    "forecast": {
+      "scripts": ["/assets/JS/components/Forecast/forecast.js"]
+    },
+
+    "consultaIncurridosAgrupados": {
+      "components": ["tableManager", "searchFilter"],
+      "scripts": ["/assets/JS/components/ConsultaIncurridos/ConsultaIncurridos.js",
+                  "/assets/JS/components/Incurridos/Incurridos.js"]
+    },
+
+    "consultaIncurridosAlma": {
+      "components": ["searchFilter","textArea", "datePickerMultiple", "datePicker", "tableManager", "select"],
+      "scripts": ["/assets/JS/components/ConsultaIncurridosFiltro/ConsultaIncurridosFiltro.js", 
+                  "/assets/JS/components/ConsultaIncurridosSearch/ConsultaIncurridosSearch.js",
+                  "/assets/JS/components/ChoiceDynamic/ChoiceDynamic.js",
+                  "/assets/JS/components/DataPicker/DataPicker.js"]
+    },
+    "consultaIncurridos": {
+      "components": ["searchFilter","textArea", "datePickerMultiple", "datePicker", "tableManager", "select"],
+      "scripts": ["/assets/JS/components/ConsultaIncurridosFiltro/ConsultaIncurridosFiltro.js", 
+                  "/assets/JS/components/ConsultaIncurridosSearch/ConsultaIncurridosSearch.js",
+                  "/assets/JS/components/ChoiceDynamic/ChoiceDynamic.js",
+                  "/assets/JS/components/DataPicker/DataPicker.js"]
+    },
+  "incumplimientoIncurridos": {
+      "components": ["searchFilter","textArea", "datePickerMultiple", "datePicker", "tableManager", "select"],
+      "scripts": ["/assets/JS/components/ConsultaIncurridosFiltro/ConsultaIncurridosFiltro.js", 
+                  "/assets/JS/components/ConsultaIncurridosSearch/ConsultaIncurridosSearch.js",
+                  "/assets/JS/components/ChoiceDynamic/ChoiceDynamic.js",
+                  "/assets/JS/components/DataPicker/DataPicker.js"]
+    },
+    "verificarIncurridos": {
+      "components": ["searchFilter","textArea", "datePickerMultiple", "datePicker", "tableManager", "select"],
+      "scripts": ["/assets/JS/components/ConsultaIncurridosFiltro/ConsultaIncurridosFiltro.js", 
+                  "/assets/JS/components/ConsultaIncurridosSearch/ConsultaIncurridosSearch.js",
+                  "/assets/JS/components/ChoiceDynamic/ChoiceDynamic.js",
+                  "/assets/JS/components/DataPicker/DataPicker.js"]
+    },
+    "registroIncurridos": {
+      "components": ["searchFilter", "select" ,"datePickerMultiple", "datePicker", "tableManager"],
+      "scripts": ["/assets/JS/components/ChoiceDynamic/ChoiceDynamic.js",
+                  "/assets/JS/components/DataPicker/DataPicker.js",
+                  "/assets/JS/components/RegistroIncurridos/RegistroIncurridos.js"]
+    },
+    "universosEstados": {
+      "scripts": ["/assets/JS/components/UniversosEstados/UniversosEstados.js"]
+    },
+    "gestionUsuarios": {
+      "components": ["searchFilter", "tableManager"],
+      "scripts": ["/assets/JS/components/GestionUsuarios/gestionUsuarios.js"]
+    },
+
+    "gestionRecursos": {
+      "components": ["searchFilter", "tableManager", "datePicker"],
+      "scripts": ["/assets/JS/components/GestionRecursos/gestionRecursos.js"]
+    },
+
+    "gestionVisibilidadRoles": {
+      "components": [ "select", "tableManager", "searchFilter"],
+      "scripts": ["/assets/JS/components/GestionVisibilidadRoles/gestionVisibilidadRoles.js"]
+    },
+
+    "configuracionPeticionesRetenes": {
+      "components": ["searchFilter", "tableManager"],
+      "scripts": ["/assets/JS/components/ConfiguracionPeticionesRetenes/configuracionPeticiones.js"]
+    },
+
+    "gestionPeriodos": {
+      "components": ["select", "datePickerMultiple", "datePicker", "searchFilter", "textArea"],
+      "scripts": [
+        "/assets/JS/components/GestionPeriodos/GestionPeriodos.js"]
+    },
+
+    "gestionPeriodosRegistroRetenes": {
+      "components": ["datePickerMultiple", "datePicker", "searchFilter", "textArea"],
+      "scripts": [
+        "/assets/JS/components/GestionPeriodos/GestionPeriodos.js"]
+    },
+
+    "estadoProgramas": {
+      "scripts": ["/assets/JS/components/estadoProgramas/estadoProgramas.js"]
+    },
+
+    "cargaPeticiones": {
+      "scripts": ["/assets/JS/components/CargaPeticiones/CargaPeticiones.js"]
+    },
+
+    "entrevistados": {
+      "components": ["tableManager", "searchFilter", "datePicker", "textArea"],
+      "scripts": ["/assets/JS/components/Entrevistados/Entrevistados.js",
+                  "/assets/JS/components/ModalEntrevistados/ModalEntrevistados.js"]
+    },
+
+    "calendarios": {
+      "components": ["tableManager", "select", "searchFilter", "datePicker"],
+      "scripts": ["/assets/JS/components/Calendarios/Calendarios.js"]
+    },
+
+    "calculadoraPuntosValor": {
+      "components": ["tableManager", "select", "searchFilter"],
+      "scripts": ["/assets/JS/components/CalculadoraPuntosValor/CalculadoraPuntosValor.js",
+                  "/assets/JS/components/CalculadoraPuntosValorSearch/CalculadoraPuntosValorSearch.js"]
+    },
+
+    "valoracionesGadget": {
+      "components": ["tableManager", "searchFilter"],
+      "scripts": ["/assets/JS/components/ValoracionesGadget-Valoraciones/ValoracionesGadget.js"]
+    }
+  }
+}

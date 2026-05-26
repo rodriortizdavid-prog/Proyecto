@@ -1,0 +1,82 @@
+/* VISIBILIDADES RECURSOS
+/* MENUS */
+#liRecursos,
+#informacionGeneral,
+#incurridoMisRecursos,
+#incumplimientoIncurridos,
+#previsionAusencias {
+    display: none;
+}
+/* Informacion General */
+#VinfoRecursos,
+#VinfoRecursos2{
+    display: none;
+}
+
+/* VISIBILIDADES CELULAS */
+/* MENUS */
+#liCelulas,
+#gestionCelula,
+#gestionEquipo{
+    display: none;
+}
+/* GESTION DE ASIGNACIONES */
+#btnAñadirCelula,
+#botonGuardar,
+#thEliminarCelula{
+    display: none;
+}
+/* GESTION DE EQUIPO */
+#accionesGestionEquipo{
+    display: none;
+}
+
+
+/* VISIBILIDAD RETENES */
+/* MENUS */
+#liRetenes,
+#registroRetenes,
+#validacionRetenes,
+#consultaRetenes,
+#revisionRetenes{
+    display: none;
+}
+/* ANS */
+#liAns,
+#registroAlegaciones {
+    display: none;
+}
+
+/* VISIBILIDAD PETICIONES */
+#liPeticiones,
+#eticiones{
+    display: none;
+}
+
+/* VISIBILIDAD CIERRE */
+#liCierre,
+#facturacion,
+#informePlanificacion{
+    display: none;
+}
+
+/* VISIBILIDAD INFORMES */
+#liInformes,
+#forecast{
+    display: none;
+}
+
+/* VISIBILIDAD CONFIGURACION */
+#liConfiguracion,
+#gestionUsuarios,
+#gestionVisibilidadRoles,
+#configuracionPeticionesRetenes{
+    display: none;
+}
+
+/* VISIBILIDAD UTILIDADES*/
+#liUtilidades,
+#estadoProgramas{
+    display: none;
+}
+ 

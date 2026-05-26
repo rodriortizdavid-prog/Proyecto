@@ -1,0 +1,165 @@
+/* TABLA DISPONIBILIDADES POR VALIDAR */
+#tablaValidacionDisponibilidades {
+    width: 100% !important;
+    table-layout: fixed;
+}
+
+/* TABLA DISPONIBILIDADES POR VALIDAR */
+/* TITULO */
+/* TABLA DISPONIBILIDADES POR VALIDAR */
+#tablaValidacionDisponibilidades {
+    width: 100% !important;
+    /* min-width: 600px; Ajusta según sea necesario */
+}
+
+
+/* RECURSO */
+#tablaValidacionDisponibilidades th:nth-child(2) {
+    width: 170px !important;
+}
+
+/* FECHA */
+#tablaValidacionDisponibilidades th:nth-child(3) {
+    width: 90px !important;
+}
+
+/* MODULO */
+#tablaValidacionDisponibilidades th:nth-child(4) {
+    width: 200px !important;
+}
+
+/* PETICION */
+#tablaValidacionDisponibilidades th:nth-child(5) {
+    width: 200px !important;
+}
+
+/* TITULO */
+#tablaValidacionDisponibilidades th:nth-child(6) {
+    width: 350px !important;
+}
+
+/* HORAS */
+#tablaValidacionDisponibilidades th:nth-child(7) {
+    width: 150px !important;
+}
+
+/* ACCION */
+#tablaValidacionDisponibilidades th:nth-child(8) {
+    width: 74px !important;
+}
+
+
+
+
+
+/*  */
+/*  */
+/*  */
+
+/* TABLA DISPONIBILIDADES VALIDADAS */
+#tablaDisponibilidadesValidadas {
+    width: 100% !important;
+}
+
+/* RECURSO */
+#tablaDisponibilidadesValidadas th:nth-child(2) {
+    width: 190px !important;
+}
+
+/* FECHA */
+#tablaDisponibilidadesValidadas th:nth-child(3) {
+    width: 120px !important;
+}
+
+/* MODULO */
+#tablaDisponibilidadesValidadas th:nth-child(4) {
+    width: 190px !important;
+}
+
+/* PETICION */
+#tablaDisponibilidadesValidadas th:nth-child(5) {
+    width: 250px !important;
+}
+
+/* HORAS ACTUACION */
+#tablaDisponibilidadesValidadas th:nth-child(7) {
+    width: 50px !important;
+}
+
+#tbodyDisponibilidadesValidadas tr {
+    height: 54px !important;
+}
+
+/* TABLA ACTUACIONES VALIDADAS */
+#tablaActuacionesValidadas th:nth-child(1),
+#tablaActuacionesValidadas th:nth-child(2) {
+    width: 100px !important;
+}
+
+#tablaActuacionesValidadas th:nth-child(3),
+#tablaActuacionesValidadas th:nth-child(4) {
+    width: 400px !important;
+}
+
+#tablaActuacionesValidadas th:nth-child(5) {
+    width: 150px !important;
+}
+
+/* DISEÑOS */
+
+#containerConsultaFechas {
+    margin-left: 20px !important;
+}
+
+#containerConsultaFechas,
+#containerConsulta {
+    display: flex;
+    flex-direction: row;
+}
+
+#containerConsultaFechas div,
+#containerConsulta div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+#validacionRetenes thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.sectionDetalleTotal {
+    height: 400px !important;
+}
+
+.validarRetenDIV {
+    display: flex;
+    flex-direction: column;
+}
+
+.validacionRetenes thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgb(218, 213, 213) !important;
+}
+
+.fechasValidacion, .fechasPeticion {
+    margin-left: 0.5rem !important;
+    margin-right: 0.5rem !important;
+}
+
+.estiloValidarTodo {
+    margin-left: auto !important;
+    margin-right: 12% !important;
+    margin-bottom: 0.25rem !important;
+}
+
+.actividadValidada,
+.descripcionValidada {
+    width: 430px !important;
+    text-overflow: ellipsis;
+}

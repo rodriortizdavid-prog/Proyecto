@@ -1,0 +1,9 @@
+/* FORECAST */
+#btnDescargaForecast {
+    background-color: white !important;
+    border-color: rgb(188, 93, 247);
+    color: #000000;
+    margin: 20px;
+    margin-top: 5%;
+    margin-left: 10%;
+}
